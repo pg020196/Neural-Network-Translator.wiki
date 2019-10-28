@@ -27,6 +27,8 @@
 | 8 | Conv1D |  |
 | 9 | Conv2D  |  |
 | 10 | Conv3D |  |
+| 10 | Activation |  |
+| 10 | (Batch Normalization) |  |
 
 ## ACTIVATION_FUNCTION
 
