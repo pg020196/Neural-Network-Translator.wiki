@@ -6,6 +6,12 @@
 | ------------- |:-------------:|-------|:-------:|
 | const uint16_t | ###numberLayers### | Describes the actual number of layers. This includes the input and the output layer as well as all hidden layers. | ??? |
 
+## LAYER_OUTPUT_WIDTH
+
+| Type | Marker | Description | Example |
+| ------------- |-------------|-------|:-------:|
+| const array of uint16_t values | Array lenght: ###numberLayers###<br/> Array values: ###layerOutputWith### | ??? | ??? |
+
 ## LAYER_TYPE
 
 | Value | Layer Type           | Status |
