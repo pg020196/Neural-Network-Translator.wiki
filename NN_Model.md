@@ -1,10 +1,10 @@
 # Variables # 
 
 ## NUMBER_OF_LAYERS
-Description: Describes the actual number of layers. This includes the input and the output layer as well as all hidden layers.
-Marker: ###numberLayers###
-Type: uint16_t
-Example: ???
+
+| Type | Marker | Description | Example |
+| ------------- |:-------------:|-------|:-------:|
+| const uint16_t | ###numberLayers### | Describes the actual number of layers. This includes the input and the output layer as well as all hidden layers. | ??? |
 
 ## LAYER_TYPE
 
