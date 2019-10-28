@@ -57,55 +57,55 @@
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###indicesWeights### | ??? | ??? |
 
 ## BIASES_START_INDEX
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###indicesBias### | ??? | ??? |
 
 ##  BIAS_ENABLED
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###useBias### | ??? | ??? |
 
 ## WEIGHTS
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of float values | Array lenght: ###dimWeights###<br/> Array values: ###weights### | ??? | ??? |
 
 ## BIASES
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of float values | Array lenght: ###dimBias###<br/> Array values: ###bias### | ??? | ??? |
 
 ## POOL_WIDTH
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###poolWidth### | ??? | ??? |
 
 ## POOL_HEIGHT
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###poolHeight### | ??? | ??? |
 
 ## HORIZONTAL_STRIDE
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###horizontalStride### | ??? | ??? |
 
 ## VERTICAL_STRIDE
 
 | Type | Marker | Description | Example |
 | ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###verticalStride### | ??? | ??? |
 
 
 ## PADDING
