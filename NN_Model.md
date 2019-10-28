@@ -10,19 +10,27 @@ Example: ???
 
 | Value | Layer Type           | Status |
 | ------------- |:-------------:|:-------:|
-| 0 | Dense | :heavy_check_mark: |
-| 1 | Flatten| :heavy_check_mark:|
-| 2 | MaxPooling1D      | :heavy_check_mark:|
-| 3 | MaxPooling2D | :heavy_check_mark:|
+| 0 | Dense | ✔️  |
+| 1 | Flatten| ✔️ |
+| 2 | MaxPooling1D      | ✔️ |
+| 3 | MaxPooling2D | ✔️ |
 | 4 | MaxPooling3D | |
-| 5 | AvgPooling1D| :heavy_check_mark:|
-| 6 | AvgPooling2D | :heavy_check_mark:|
+| 5 | AvgPooling1D| ✔️ |
+| 6 | AvgPooling2D | ✔️ |
 | 7 | AvgPooling3D|  |
 | 8 | Conv1D |  |
 | 9 | Conv2D  |  |
 | 10 | Conv3D |  |
 
 ## ACTIVATION_FUNCTION
+
+| Value | Activation Function           | Status |
+| ------------- |:-------------:|:-------:|
+| 0 | Linear| ✔️  |
+| 1 | Sigmoid| ✔️ |
+| 2 | ReLu | ✔️ |
+| 3 | TanH| ✔️ |
+| 4 | Softmax| ✔️ |
 
 ## WEIGHTS_START_INDEX
 
