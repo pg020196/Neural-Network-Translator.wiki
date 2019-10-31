@@ -25,19 +25,20 @@
 
 | Value | Layer Type           | Status |
 | ------------- |:-------------:|:-------:|
-| 0 | Dense | ✔️  |
-| 1 | Flatten| ✔️ |
-| 2 | MaxPooling1D      | ✔️ |
-| 3 | MaxPooling2D | ✔️ |
-| 4 | MaxPooling3D | |
-| 5 | AvgPooling1D| ✔️ |
-| 6 | AvgPooling2D | ✔️ |
-| 7 | AvgPooling3D|  |
-| 8 | Conv1D |  |
-| 9 | Conv2D  |  |
-| 10 | Conv3D |  |
-| 10 | Activation |  |
-| 10 | (Batch Normalization) |  |
+| 0 | DropOut | ✔️ |
+| 1 | Dense | ✔️  |
+| 2 | Flatten| ✔️ |
+| 3 | MaxPooling1D      | ✔️ |
+| 4 | MaxPooling2D | ✔️ |
+| 5 | MaxPooling3D | |
+| 6 | AvgPooling1D| ✔️ |
+| 7 | AvgPooling2D | ✔️ |
+| 8 | AvgPooling3D|  |
+| 9 | Conv1D |  |
+| 10 | Conv2D  |  |
+| 11 | Conv3D |  |
+| 12 | Activation |  |
+| 13 | (Batch Normalization) |  |
 
 ## ACTIVATION_FUNCTION
 
