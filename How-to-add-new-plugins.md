@@ -26,12 +26,14 @@ Within the converter conversions are performed after the transformation from fro
 All conversion plugins have to be placed in the folder _/conversion_ in order to be detected as available conversion plugin.
 
 # Backend
-Backend plugins convert data from the intermediate format into a specific output format which can be flashed and run on a microcontroller. For example a plugin for the Arduino platform transforms the intermediate format into C-Code.<br>
+Backend plugins convert data from the intermediate format into a specific output format which can be flashed and run on a microcontroller. For example a plugin for the Arduino platform transforms the intermediate format into C-code.<br>
 <br>
 A new backend plugin has to inherit from the BackendPlugin class. Therefore, all backend plugins have to provide a method with the following signature in order to convert data from the intermediate format into a specific output format:<br>
 `def translate_to_native_code(self, input)`<br>
 <br>
 In addition to an identifier and a description required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be execute directly after the transformation into the intermediate format.<br>
+<br>
+For the conversion to C-code there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-backend_utils), which can be utilized in order to simplify the creation of new backend plugins for C-code.<br>
 <br>
 All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
 
