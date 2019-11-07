@@ -18,11 +18,20 @@ All frontend plugins have to be placed in the folder _/frontend_ in order to be 
 # Conversion
 Conversion plugins perform different transformations on the intermediate format, like converting from float to integer values etc. The input and output of those plugins have to be a valid intermediate JSON format as stated before.<br>
 <br>
+A new conversion plugin has to inherit from the ConversionPlugin class. Therefore, all conversion plugins have to provide a method with the following signature in order process the given input and perform the specific conversion:<br>
+`def process(self, input)`<br>
+<br>
 Within the converter conversions are performed after the transformation from frontend to intermediate format. In a first step the conversions required by the backend plugin are performed. Afterwards the conversions specified by the user are executed.<br>
 <br>
 All conversion plugins have to be placed in the folder _/conversion_ in order to be detected as available conversion plugin.
 
 # Backend
-
+Backend plugins convert data from the intermediate format into a specific output format which can be flashed and run on a microcontroller. For example a plugin for the Arduino platform transforms the intermediate format into C-Code.<br>
+<br>
+A new backend plugin has to inherit from the BackendPlugin class. Therefore, all backend plugins have to provide a method with the following signature in order to convert data from the intermediate format into a specific output format:<br>
+`def translate_to_native_code(self, input)`<br>
+<br>
+In addition to an identifier and a description required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be execute directly after the transformation into the intermediate format.<br>
+<br>
 All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
 
