@@ -1,4 +1,5 @@
 In order to create a new plugin for the Neural Network Translator a new python class has to be added in one of the folders (frontend, backend or conversation).<br>
+<br>
 All plugins need a unique identifier in order to differentiate between the available plugins, and a description describing the use case of the plugin briefly.<br>
 <br>
 In the following sections the process for the specific plugins will be described in more detail.
@@ -19,7 +20,9 @@ Conversion plugins perform different transformations on the intermediate format,
 <br>
 Within the converter conversions are performed after the transformation from frontend to intermediate format. In a first step the conversions required by the backend plugin are performed. Afterwards the conversions specified by the user are executed.<br>
 <br>
-All conversion plugins have to be placed in the folder _/conversion_ in order to be detected as available frontend plugin.
+All conversion plugins have to be placed in the folder _/conversion_ in order to be detected as available conversion plugin.
 
 # Backend
+
+All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
 
