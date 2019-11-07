@@ -3,7 +3,7 @@ In the following sections the process for the specific plugins will be described
 
 # Frontend
 A new frontend plugin has to inherit from the BackendPlugin class. Therefore, frontend plugins have to provide a method  which converts a given input (in form of a file containing the architecture and weights produced by a framework) to the intermediate format specified within this project.<br>
-The signature of this method has to look as follows:
+The signature of this method has to look as follows:<br>
 `def transform_to_intermediate_format(self, input)`
 <br>
 The intermediate JSON-schema description can be found in the repository or as an described version [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Intermediate-JSON-schema).
