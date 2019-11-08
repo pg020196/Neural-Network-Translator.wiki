@@ -31,14 +31,14 @@
 | 3 | MaxPooling1D      | ✔️ |
 | 3 | MaxPooling2D | ✔️ |
 | 3 | MaxPooling3D | |
-| 6 | AvgPooling1D| ✔️ |
-| 6 | AvgPooling2D | ✔️ |
-| 6 | AvgPooling3D|  |
-| 9 | Conv1D |  |
-| 9 | Conv2D  |  |
-| 9 | Conv3D |  |
-| 12 | Activation |  |
-| 13 | (Batch Normalization) |  |
+| 4 | AvgPooling1D| ✔️ |
+| 4 | AvgPooling2D | ✔️ |
+| 4 | AvgPooling3D|  |
+| 5 | Conv1D |  |
+| 5 | Conv2D  |  |
+| 5 | Conv3D |  |
+| 6 | Activation |  |
+| 7 | (Batch Normalization) |  |
 
 ## ACTIVATION_FUNCTION
 
