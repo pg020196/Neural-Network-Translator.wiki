@@ -29,14 +29,14 @@
 | 1 | Dense | ✔️  |
 | 2 | Flatten| ✔️ |
 | 3 | MaxPooling1D      | ✔️ |
-| 4 | MaxPooling2D | ✔️ |
-| 5 | MaxPooling3D | |
+| 3 | MaxPooling2D | ✔️ |
+| 3 | MaxPooling3D | |
 | 6 | AvgPooling1D| ✔️ |
-| 7 | AvgPooling2D | ✔️ |
-| 8 | AvgPooling3D|  |
+| 6 | AvgPooling2D | ✔️ |
+| 6 | AvgPooling3D|  |
 | 9 | Conv1D |  |
-| 10 | Conv2D  |  |
-| 11 | Conv3D |  |
+| 9 | Conv2D  |  |
+| 9 | Conv3D |  |
 | 12 | Activation |  |
 | 13 | (Batch Normalization) |  |
 
