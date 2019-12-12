@@ -37,8 +37,9 @@
 | 5 | Conv1D |  |
 | 5 | Conv2D  |  |
 | 5 | Conv3D |  |
-| 6 | Activation |  |
+| 6 | Activation | ✔️ |
 | 7 | (Batch Normalization) |  |
+| 8 | Bias | ✔️ |
 
 ## ACTIVATION_FUNCTION
 
