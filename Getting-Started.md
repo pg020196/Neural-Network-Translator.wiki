@@ -1,1 +1,4 @@
-copy information from readme 
+- Setup
+- Project structure
+- Where to start
+- Link to samples
