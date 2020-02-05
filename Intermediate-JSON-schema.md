@@ -1,5 +1,7 @@
 # Description of the intermediate JSON schema
 
+The following code is of an exemplary network with a dense layer:
+
 ```JSON
 {
     "class_name": "Sequential",
@@ -19,8 +21,10 @@
                     "activation": "sigmoid",
                     "use_bias": true
                 },
-                "kernel_values": [],
-                "bias_values": [],
-              }
-]}}
+                "kernel_values": [...],
+                "bias_values": [...]
+              }, ...
+        ], ...
+    }
+}
 ```
