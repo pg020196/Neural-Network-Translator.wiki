@@ -1,6 +1,7 @@
 The GCC backend_utils provide a set of commonly needed functionality for the GCC backend. Although those functions were created for the use in the GCC backend, they can be used in other backends using a similiar structure as the GCC backend too.
 
-At the moment the following functions are available
+At the moment the following functions are available:
+
 | Method name | Parameters | Functionality | 
 |-------------|------------|---------------|
 | replace_markers |  |  |
