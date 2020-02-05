@@ -9,7 +9,7 @@ The unit tests for the GCC backend includes at the moment one test.<br>
 <br>
 
 | Method name | Covered functionality | Expected result |
-|-------------|-----------------------|-----------------|
+|---------|----------------|----------------------------|
 | test_buildMarkers_validIntermediateFormat_validMarkerDict | A marker dictionary is produced from a given intermediate format. | A valid marker dictionary containing all required marker keys is produced. |
 
 # Unit tests for the backend_utils
