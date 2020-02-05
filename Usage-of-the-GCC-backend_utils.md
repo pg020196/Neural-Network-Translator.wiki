@@ -15,7 +15,5 @@ At the moment the following functions are available:
 | get_strides_strings | input | Returns an array with stride height values and an array with stride width values of the given input |
 | get_padding_string | input, padding_types |  |
 | get_activation_function_string | input, activation_functions | Returns a string containing an array of indices representing the activation function for each layer |
-| get_bias_information | input | Returns a string containing an array of bools indicating the usage of biases,
-       a string containing an array of indices indicating the start position of biases for each layer,
-       and a flattened array of weights values |
+| get_bias_information | input | Returns a string containing an array of bools indicating the usage of biases, a string containing an array of indices indicating the start position of biases for each layer, and a flattened array of weights values |
 | get_weight_information | input, layerOutputHeight | Returns a string containing an array of indices indicating the start position of weights for each layer, and a flattened array of weights values |
