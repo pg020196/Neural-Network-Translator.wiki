@@ -3,6 +3,7 @@ In the following this intermediate format will be described in more detail in or
 <br>
 The correctness of the generated network model is checked after the transformation by the respective frontend plugin during the program run of the Neural-Network-Translator and the program run is aborted if the result does not correspond to the defined schema.<br>
 The intermediate format was created as json and thus can easily be generated and read in Python.<br>
+### Structure of the intermediate format
 The basic structure of the format looks like follows:
 
 ```
@@ -21,6 +22,7 @@ The basic structure of the format looks like follows:
 }
 ```
 
+### Valid attributes contained in the layer config object
 The configuration of the layer can contain multiple attributes which define the behaviour of the layer.<br>
 <br>
 The following attributes are valid entries in the configuration object:
@@ -39,8 +41,8 @@ The following attributes are valid entries in the configuration object:
 | padding | `same` if padding is used or `valid` if not  |
 | strides | Array with the stride size. For example: `[2,2]` |
 
-<br>
-**The following code is of an exemplary network with a dense layer:**
+### Example of the intermediate format
+The following code is of an exemplary network with a dense layer:
 
 ```
 {
