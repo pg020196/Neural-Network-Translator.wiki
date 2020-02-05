@@ -8,7 +8,7 @@ The parameter input in the table below references always to a valid network mode
 |-------------|------------|---------------|
 | replace_markers | file, markers | Replaces all given markes in the given file with their respective value. |
 | read_marker_file | filename | Reads the file with given filename. |
-| write_header_and_c_file | out_dir, h_file, h_file_name, c_file_source, c_file_name, exec_file | Writes header- and c-file into given output directory. |
+| write_header_and_c_file | out_dir, h_file, h_file_name, c_file_source, c_file_name, exec_file | Writes header- (h_file and h_file) and c-file (c_file_source, c_file_name) into given output directory (out_dir). Optionally an executable file (exec_file) is copied into the given output directory. |
 | convert_array_to_string | array | Returns a string representation of the given array with surrounding curly brackets. |
 | get_number_of_layers | input | Returns the number of layers in the given network model. |
 | get_layer_types_string | input, layer_types | Returns a string containing an array of indices representing the layer type of each layer. Indices are taken from the given layer_types dictionary of the form `{<layer_name>:<index>}`. |
