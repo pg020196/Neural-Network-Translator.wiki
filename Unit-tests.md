@@ -1,8 +1,8 @@
-In order to test the Neural-Network-Translator some unit tests have been implemented.<br>
-To execute all unit tests for this project, the following command can be executed (from the root directory of the repository): <br>`python -m test.complete_test_suite`<br>
+In order to test new functionalities and refactorings of the Neural-Network-Translator some unit tests have been implemented.<br>
+To execute all available unit tests for this project, the following command can be executed (from the root directory of the repository): <br>`python -m test.complete_test_suite`<br>
 This module will call all test cases from all available unit test suites.<br>
 <br>
-The names of all unit test is oriented to the following naming scheme:<br>
+The names of all unit tests are oriented to the following naming scheme:<br>
 `[test_MethodName_StateUnderTest_ExpectedBehavior]`<br>
 This should facilitate the interpretation of the unit test by their name.<br>
 <br>
