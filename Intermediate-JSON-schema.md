@@ -22,6 +22,7 @@ The basic structure of the format looks like follows:
 ```
 
 The configuration of the layer can contain multiple attributes which define the behaviour of the layer.<br>
+<br>
 The following attributes are valid entries in the configuration object:
 
 | Key | Value |
@@ -38,6 +39,7 @@ The following attributes are valid entries in the configuration object:
 | padding | `same` if padding is used or `valid` if not  |
 | strides | Array with the stride size. For example: `[2,2]` |
 
+<br>
 **The following code is of an exemplary network with a dense layer:**
 
 ```
