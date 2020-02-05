@@ -5,7 +5,7 @@ The correctness of the generated network model is checked after the transformati
 The intermediate format was created as json and thus can be easily generated and read in Python.<br>
 The basic structure of the format looks like follows:
 
-```JSON 
+```
 {
     "class_name" : <type of the network>,
     "config" : {
@@ -40,7 +40,7 @@ The following attributes are valid entries in the configuration object:
 
 **The following code is of an exemplary network with a dense layer:**
 
-```JSON
+```
 {
     "class_name": "Sequential",
     "config": {
