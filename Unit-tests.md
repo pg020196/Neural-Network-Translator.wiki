@@ -6,12 +6,12 @@ The names of all unit tests are oriented to the following naming scheme:<br>
 `[test_MethodName_StateUnderTest_ExpectedBehavior]`<br>
 This should facilitate the interpretation of the unit test by their name.<br>
 <br>
-At the moment unit tests for the following components are available:<br>
+**At the moment unit tests for the following components are available:**<br>
 
 # Unit tests for the GCC backend plugin
 The unit tests for the GCC backend include one test at the moment.<br>
 <br>
-Available unit tests:
+**Available unit tests:**
 * test_buildMarkers_validIntermediateFormat_validMarkerDict
 
 This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
@@ -20,7 +20,7 @@ This tests can also be executed seperately with the following command (executed 
 # Unit tests for the backend_utils
 The unit tests for the backend_utils class include 26 tests at the moment.<br>
 <br>
-Available unit tests:
+**Available unit tests:**
 * test_replaceMarkers_stringWithSingleMarker_correctReplacedMarker
 * test_replaceMarkers_stringWithMultipleSameMarkers_correctReplacedMarkers 
 * test_replaceMarkers_stringWithMultipleDifferentMarkers_correctReplacedMarkers 
