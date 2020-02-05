@@ -2,7 +2,7 @@ The GCC backend_utils provide a set of commonly needed functions for the GCC bac
 The range of functions reaches from simple IO Tasks to specific information contained in the intermediate format.<br>
 <br>
 The parameter input in the table below references always to a valid network model in the intermediate format.<br>
-At the moment the following functions are available:
+### Currently available functions
 
 | Method name | Parameters | Functionality | 
 |-------------|------------|---------------|
