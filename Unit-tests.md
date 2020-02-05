@@ -49,4 +49,4 @@ Available unit tests:
 * test_getWeightInformation_MixedLayerSomeUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString
 <br>
 This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
-`python -m test.backend_utils_test` <br>
+`python -m test.complete_test_suite` <br>
