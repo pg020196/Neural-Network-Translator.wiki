@@ -13,7 +13,7 @@ The unit tests for the GCC backend include one test at the moment.<br>
 <br>
 Available unit tests:
 * test_buildMarkers_validIntermediateFormat_validMarkerDict
-<br>
+
 This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
 `python -m test.gcc_backend_test` <br>
 
@@ -47,6 +47,6 @@ Available unit tests:
 * test_getWeightInformation_3DenseLayerAllUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString 
 * test_getWeightInformation_2DenseLayerAllUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString 
 * test_getWeightInformation_MixedLayerSomeUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString
-<br>
+
 This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
-`python -m test.complete_test_suite` <br>
+`python -m test.backend_utils_test` <br>
