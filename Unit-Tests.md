@@ -7,6 +7,7 @@ At the moment unit tests for the following components are available:<br>
 # Unit tests for the GCC backend plugin
 The unit tests for the GCC backend includes at the moment one test.<br>
 <br>
+
 | Method name | Covered functionality | Expected result |
 |-------------|-----------------------|-----------------|
 | test_buildMarkers_validIntermediateFormat_validMarkerDict | A marker dictionary is produced from a given intermediate format. | A valid marker dictionary containing all required marker keys is produced. |
