@@ -5,7 +5,7 @@ This module will call all test cases from all available unit test suites.<br>
 <br>
 ### Naming convention for unit tests
 The names of all unit tests are oriented to the following naming scheme:<br>
-`[test_MethodName_StateUnderTest_ExpectedBehavior]`<br>
+`[test_MethodName_StateUnderTest_ExpectedBehavior]`<br><br>
 This should facilitate the interpretation of the unit test by their name.<br>
 <br>
 
