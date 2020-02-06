@@ -1,5 +1,5 @@
 The GCC backend_utils provide a set of commonly needed functions for the GCC backend. Although those functionality was created for the use in the GCC backend, it can also be used in other backends using a similiar structure as the GCC backend.<br>
-The range of functions reaches from simple IO Tasks to specific information contained in the intermediate format.<br>
+The range of functions reaches from simple IO Tasks to the provision of specific information contained in the intermediate format.<br>
 <br>
 The parameter input in the table below references always to a valid network model in the intermediate format.<br>
 ### Currently available functions
