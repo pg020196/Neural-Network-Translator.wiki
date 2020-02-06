@@ -1,5 +1,5 @@
 Within the Neural-Network-Translator the frontend plugins transform a given network model created with a specific framework into an intermediate format, which can be translated into a executable form for a specific backend.<br>
-In the following this intermediate format will be described in more detail in order to understand what happens in a frontend plugin.<br>
+In the following the intermediate format will be described in more detail in order to understand what happens in a frontend plugin.<br>
 <br>
 The correctness of the generated network model is checked after the transformation by the respective frontend plugin during the program run of the Neural-Network-Translator and the program run is aborted if the result does not correspond to the defined schema.<br>
 The intermediate format was created as json and thus can easily be generated and read in Python.<br>
