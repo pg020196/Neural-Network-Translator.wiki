@@ -22,7 +22,7 @@ The following software components and dependencies are needed:
 
 ### 1.2.3. Set up Python Environment
 
-There are multiple ways to set up the python environment, either with the provided requirements.txt file or with the conda-environment.yml files. The whole project is based on Python 3.7. Unfortunately some componentes, in specific the Microsoft CNTK framework, are not available for Python 3.6. Therefore, the proof of concept for the CNTK framework requires a special environment, which is also provided.
+There are multiple ways to set up the python environment, either with the provided requirements.txt file or with the conda-environment.yml files. The whole project is based on Python 3.7. Unfortunately some componentes, in specific the Microsoft CNTK framework, are only available for Python 3.6. Therefore, the proof of concept for the CNTK framework requires a special environment, which is also provided.
 The environments can be set up as follows:
 
 #### a) Set up the Environment using the provided `nnt_requirements.txt`
