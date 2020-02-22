@@ -1,3 +1,8 @@
+Grundkonzept
+C-File mit Markern
+Bildet Funktionalität eines neuronalen Neztzes ab
+Was wird unterstützt
+
 # Variables # 
 
 ## NUMBER_OF_LAYERS
