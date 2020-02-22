@@ -8,4 +8,4 @@ Translates high-level neural network models to native code for specified backend
 | i | input | True | Input file containing the neural network model | '/usr/tmp/model.h5' |
 | o | output | True | Output file to write to | '/usr/tmp/output.ino' |
 
-- Project and software architecture
+- Screenshot of software architecture form Sprint02
