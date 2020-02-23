@@ -1,6 +1,6 @@
 Translates high-level neural network models to native code for specified backend
 
-<p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/wiki/nnt_translator_architecture.png" alt="Architecture of the NN Translator" width="70%"/></p>
+<p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/wiki/nnt_translator_architecture.png" alt="Architecture of the NN Translator" width="100%"/></p>
 
 |Opt|Long_Opt|Required|Description|Example|
 |-----|---------|:-----:|--------------------|-------|
