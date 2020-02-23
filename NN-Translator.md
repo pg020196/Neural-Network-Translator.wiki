@@ -5,6 +5,9 @@ The NN Translator class is the central component of the project, serves to call 
 <p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/wiki/nnt_translator_architecture.png" alt="Architecture of the NN Translator" width="100%"/></p>
 
 # Function call and available parameters
+In order to give the user options to control what is happening while converting a given neural network, the NN Translator provides some command line parameters.<br>
+The following table shows all available parameters with short and long opt name, a short description and an example parameter value:
+
 |Opt|Long_Opt|Required|Description|Example|
 |-----|---------|:-----:|--------------------|-------|
 | f | frontend | True | Frontend type of the input file | keras |
