@@ -16,7 +16,7 @@ Jupyter Notebook (nnt)
 
 Next, you should see the file navigation of the Jupyter server. Navigate to the location where you cloned the repository to, select "*Neural-Network-Translator*" -> "*samples*" -> "*keras*" -> "*keras example networks.ipynb*". Then, simply follow the Jupyter Notebook to create a sample neural network. In this example, we will only use the "2 Layer Diabetes" model.
 
-You can also try to translate other neural network models which were created with keras, if the model does only contain supported layers and arguments. You can find the supported layers at the [NN_Model section of this wiki.](https://github.com/pg020196/Neural-Network-Translator/wiki/NN_Model)
+You can also try to translate other neural network models which were created with keras, if the model does only contain supported layers and arguments. You can find the supported layers at the [NN_Model section](https://github.com/pg020196/Neural-Network-Translator/wiki/NN_Model-of-the-GCC-Backend) of this wiki.
 
 ## 2. Translate Neural Networks
 
