@@ -1,6 +1,8 @@
 # Neural-Network-Translator Wiki
 Welcome to the project wiki of the Neural-Network-Translator project. This wiki covers all you need to know if you want to use or extend the neural network translator.
 
+<p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/readme/nnt_icon.png" alt="Icon of the Neural-Network-Translator" width="100%"/></p>
+
 # Project Motivation
 
 Nowadays, neural networks are often modeled and trained with powerful frameworks, such as Microsoft Cognitive Toolkit, Keras or Tensorflow. While the training of these neural networks is often performed on very powerful hardware, the hardware of the final product on which the models will be executed later, however, is usually much less powerful due to the cost-driven requirements. Particularly in the embedded area, the question, therefore, arises how the trained models can be implemented on the embedded systems used in practice.
