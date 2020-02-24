@@ -90,13 +90,15 @@ The test folder provides exemplary implementations of unit tests for the backend
 
 # 3. Where and How to start?
 
+This section briefly convers how to work with the Neural-Network-Translator. A step-by-step guide on how to run the translator can be found in the [How to Run section](https://github.com/pg020196/Neural-Network-Translator/wiki/How-to-Run).
+
 ## 3.1. Create a simple Neural Network with Keras
 
-For the project's start we decided to build a translator for neural networks made with Keras (TensorFlow) to an Arduino micro controller. To prove the concept of being able to translate models created with different frameworks, we then created Jupyter Notebooks which cover the information extraction from CNTK and PyTorch neural networks. Since the latter two are only proof of concepts, a good way to start is to look at the Jupyter Notebook "keras example networks" which explains how simple neural networks can be created with Keras. If you are already familiar with training neural networks with Keras, you can jump to the next section which covers  a sample translation of a neural network to an arduino backend.
+For the project's start we decided to build a translator for neural networks made with Keras (TensorFlow) to an Arduino micro controller. To prove the concept of being able to translate models created with different frameworks, we then created Jupyter Notebooks which cover the information extraction from CNTK and PyTorch neural networks. Since the latter two are only proof of concepts, a good way to start is to look at the Jupyter Notebook "keras example networks" which explains how simple neural networks can be created with Keras. If you are already familiar with training neural networks with Keras, you can jump to the next section which covers a sample translation of a neural network to an arduino backend.
 
 ## 3.2. Translate a simple Neural Network created with Keras to an Arduino Backend
 
-With a created neural network at hand, you can start the translation process. Therefore, simply run the neural network translator as described in the [How to Run section](https://github.com/pg020196/Neural-Network-Translator/wiki/How-to-Run).
+With a created neural network at hand, you can start the translation process. Therefore, simply run the neural network translator.
 
 # 4. How to contribute to the Project
 
