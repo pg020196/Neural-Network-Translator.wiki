@@ -96,8 +96,8 @@ For the project's start we decided to build a translator for neural networks mad
 
 ## 3.2. Translate a simple Neural Network created with Keras to an Arduino Backend
 
-With a created neural network at hand, you can start the translation process. Therefore, simply run the neural network translator as described **in the how to run section**.
+With a created neural network at hand, you can start the translation process. Therefore, simply run the neural network translator as described in the [How to Run section](https://github.com/pg020196/Neural-Network-Translator/wiki/How-to-Run).
 
-## 4. How to contribute to the Project
+# 4. How to contribute to the Project
 
 Please feel free to contribute to the project according to the provided license. A good way to get to know the project's structure is to follow the steps in Chapter 3 to perform a simple translation. In addition to that, this wiki contains further information about the software structure and how to add new plugins.
