@@ -1,125 +1,79 @@
-Grundkonzept
-C-File mit Markern
-Bildet Funktionalität eines neuronalen Neztzes ab
-Was wird unterstützt
+This page covers the idea of the nn_model in the gcc_backend. The nn_model consists of a .h-template and .c-template which represent templates for regular .h- and .c-files.
 
-# Variables # 
+The *.h-template* holds hold two different types of code:
 
-## NUMBER_OF_LAYERS
+* **Static Code**: Code for variable definitions and function signatures.
+* **Code with Marker Elements:** While translating a neural network model, these marker elements are replaced with the proper values extracted from the neural network model. 
 
-| Type | Marker | Description | Example |
-| ------------- |:-------------:|-------|:-------:|
-| const uint16_t | ###numberLayers### | Describes the actual number of layers. This includes the input and the output layer as well as all hidden layers. | ??? |
+The *.c-template* only contains the implementation of the different functions of a neural network as **static code**. This code is not changed during the translation process.
 
-## LAYER_OUTPUT_WIDTH
+The following *marker elements* are used in the *.h-template*:
 
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###numberLayers###<br/> Array values: ###layerOutputWidth### | ??? | ??? |
+| Maker Name                | Description                                                  |
+| :------------------------ | ------------------------------------------------------------ |
+| ###activationFunctions### | An array which contains the activation function identifiers as int values for each layer. The length of the array is *###dimNumberLayers###*. The possible integer values are specified below in the "Activation Function"-Enumeration. |
+| ###bias###                | Holds all the bias values for all the layers as a flattened array. The length of the array is *###dimBias###*. |
+| ###dimNumberLayers###     | Defines the total number of layers including the (input, output, and hidden layers) - 1. |
+| ###horizontalStride###    | Defines the horizontal step sizes for the filter of each layer. The length of the array is *###dimNumberLayers###*. |
+| ###indicesBias###         | Represents an array filled with integer values for each layer representing the start index of the bias values in the BIASES array for each layer. The length of the array is *###dimNumberLayers###*. The possible integer values are in the range of [0,...,###dimBias###-1]. |
+| ###indicesWeights###      | Represents an array filled with integer values for each layer representing the start index of the bias values in the WEIGHTS array for each layer. The length of the array is *###dimNumberLayers###*. The possible integer values are in the range of [0,...,###dimWeights###-1]. |
+| ###layerOutputDepth###    | Defines the output depth for each layer in an array of the length *###numberLayers###*. The depth of the input shape in neural network frameworks is equivalent to the ouput-depth for the 0th element of the array. |
+| ###layerOutputHeight###   | Defines the output height for each layer in an array of the length *###numberLayers###*. The height of the input shape in neural network frameworks is equivalent to the ouput-depth for the 0th element of the array. |
+| ###layerOutputWidth###    | Defines the output width for each layer in an array of the length *###numberLayers###*. The width of the input shape in neural network frameworks is equivalent to the ouput-depth for the 0th element of the array. |
+| ###layerTypes###          | Represents an array filled with integer values for each layer depending on the layer type. The length of the array is *###dimNumberLayers###*. The possible integer values are specified below in the "Layer Types"-Enumeration. |
+| ###numberLayers###        | Defines the total number of layers including the input, output, and hidden layers |
+| ###padding###             | Represents an array filled with either a 0 or a 1 for each layer depending on whether padding should be applied in each layer. The length of the array is *###dimNumberLayers###*. |
+| ###poolHeight###          | Defines the height of the filter for each layer. The length of the array is *###dimNumberLayers###*. |
+| ###poolWidth###           | Defines the width of the filter for each layer. The length of the array is *###dimNumberLayers###*. |
+| ###useBias###             | Represents an array filled with either a 0 or a 1 for each layer depending on whether bias values should be applied in each layer. The length of the array is *###dimNumberLayers###*. |
+| ###vertialStride###       | Defines the vertical step sizes of the filter for each layer. The length of the array is *###dimNumberLayers###*. |
+| ###weights###             | Holds all the weight values for all the layers as a flattened array. The length of the array is *###dimWeights###*. |
 
-## LAYER_OUTPUT_HEIGHT
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###numberLayers###<br/> Array values: ###layerOutputHeight### | ??? | ??? |
+# Supported Neural Network Structures for the GCC-Backend
 
-## LAYER_TYPE
+All functionality of a neural network must be implemented in the .c-template file. Currently, the following features are supported:
 
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###layerTypes### | ??? | ??? |
+**Neural Network Structure**:
 
-| Value | Layer Type           | Status |
-| ------------- |:-------------:|:-------:|
-| 0 | DropOut | ✔️ |
-| 1 | Dense | ✔️  |
-| 2 | Flatten| ✔️ |
-| 3 | MaxPooling1D      | ✔️ |
-| 3 | MaxPooling2D | ✔️ |
-| 3 | MaxPooling3D | |
-| 4 | AvgPooling1D| ✔️ |
-| 4 | AvgPooling2D | ✔️ |
-| 4 | AvgPooling3D|  |
-| 5 | Conv1D |  |
-| 5 | Conv2D  |  |
-| 5 | Conv3D |  |
-| 6 | Activation | ✔️ |
-| 7 | (Batch Normalization) |  |
-| 8 | Bias | ✔️ |
+|   Neural Network Structure   | Status |
+| :--------------------------: | :----: |
+| Feed Forward Neural Network  |   ✔️    |
+|   Recurrent Neural Network   |        |
+| Convolutional Neural Network |        |
 
-## ACTIVATION_FUNCTION
+**Activation Function:**
 
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###activationFunctions### | ??? | ??? |
+| Enum-Value | Int-Value | Activation Function (af) | Status |
+| ---------- | --------- | :----------------------: | :----: |
+| af_linear  | 0         |          Linear          |   ✔️    |
+| af_sigmoid | 1         |         Sigmoid          |   ✔️    |
+| af_relu    | 2         |           ReLu           |   ✔️    |
+| af_tanh    | 3         |           TanH           |   ✔️    |
+| af_softmax | 4         |         Softmax          |   ✔️    |
 
-| Value | Activation Function           | Status |
-| ------------- |:-------------:|:-------:|
-| 0 | Linear| ✔️  |
-| 1 | Sigmoid| ✔️ |
-| 2 | ReLu | ✔️ |
-| 3 | TanH| ✔️ |
-| 4 | Softmax| ✔️ |
+**Layer Types:**
 
-## WEIGHTS_START_INDEX
+| Enum-Value             | Int-Value |   Layer Type (lt)   | Status |
+| ---------------------- | --------- | :-----------------: | :----: |
+| lt_dropout             | 0         |       DropOut       |   ✔️    |
+| lt_dense               | 1         |        Dense        |   ✔️    |
+| lt_flatten             | 2         |       Flatten       |   ✔️    |
+| lt_max_pooling         | 3         |    MaxPooling1D     |   ✔️    |
+| lt_max_pooling         | 3         |    MaxPooling2D     |   ✔️    |
+| lt_max_pooling         | 3         |    MaxPooling3D     |        |
+| lt_avg_pooling         | 4         |    AvgPooling1D     |   ✔️    |
+| lt_avg_pooling         | 4         |    AvgPooling2D     |   ✔️    |
+| lt_avg_pooling         | 4         |    AvgPooling3D     |        |
+| lt_convolution         | 5         |       Conv1D        |        |
+| lt_convolution         | 5         |       Conv2D        |        |
+| lt_convolution         | 5         |       Conv3D        |        |
+| lt_activation          | 6         |     Activation      |   ✔️    |
+| lt_batch_normalization | 7         | Batch Normalization |        |
+| lt_bias                | 8         |        Bias         |   ✔️    |
 
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###indicesWeights### | ??? | ??? |
+**Padding**
 
-## BIASES_START_INDEX
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###indicesBias### | ??? | ??? |
-
-##  BIAS_ENABLED
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###useBias### | ??? | ??? |
-
-## WEIGHTS
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of float values | Array lenght: ###dimWeights###<br/> Array values: ###weights### | ??? | ??? |
-
-## BIASES
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of float values | Array lenght: ###dimBias###<br/> Array values: ###bias### | ??? | ??? |
-
-## POOL_WIDTH
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###poolWidth### | ??? | ??? |
-
-## POOL_HEIGHT
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###poolHeight### | ??? | ??? |
-
-## HORIZONTAL_STRIDE
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###horizontalStride### | ??? | ??? |
-
-## VERTICAL_STRIDE
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint16_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###verticalStride### | ??? | ??? |
-
-
-## PADDING
-
-| Type | Marker | Description | Example |
-| ------------- |-------------|-------|:-------:|
-| const array of uint8_t values | Array lenght: ###dimNumberLayers###<br/> Array values: ###padding### | ??? | ??? |
-
-
-# Functions
+| Enum-Value    | Int-Value |   Padding Type   | Status |
+| ------------- | --------- | :--------------: | :----: |
+| padding_valid | 0         | Disables padding |   ✔️    |
+| padding_same  | 1         | Enables padding  |   ✔️    |
