@@ -1,6 +1,6 @@
 This section covers everything you need to know if you want to run the Neural-Network-Translator and all its subcomponents in this repository. As an example, a neural network created with Keras will be converted into native C code for the GCC compiler. Then it is shown how the generated code can be flashed to an Arduino micro-controller. Finally, both unit and integration tests are executed. The topics are presented in chronological order.
 
-The following steps are required for this example:
+The following preparations are required for this example:
 
 * The Conda Environment is set up as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Getting-Started)
 * The [Arduino IDE](https://www.arduino.cc/en/Main/Software) is installed and recognizes an Arduino device (tested with an Arduino Nano)
