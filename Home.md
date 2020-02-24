@@ -1,7 +1,7 @@
+<p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/master/.github/resources/readme/nnt_icon.png" alt="Icon of the Neural-Network-Translator" width="70%"/></p>
+
 # Neural-Network-Translator Wiki
 Welcome to the project wiki of the Neural-Network-Translator project. This wiki covers all you need to know if you want to use or extend the neural network translator.
-
-<p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/readme/nnt_icon.png" alt="Icon of the Neural-Network-Translator" width="70%"/></p>
 
 # Project Motivation
 
