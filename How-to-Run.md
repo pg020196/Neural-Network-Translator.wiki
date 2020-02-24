@@ -1,4 +1,4 @@
-This section covers everything you need to know if you want to run the Neural-Network-Translator and all its subcomponents in this repository. As an example, a neural network created with Keras will be converted into native C code for the GCC compiler. Then it is shown how the generated code can be flashed to an Arduino micro-controller. Finally, both unit and integration tests are executed. The topics are presented in chronological order.
+This section covers everything you need to know if you want to run the Neural-Network-Translator and all its subcomponents in this repository. As an example, a neural network created with Keras will be converted into native C code for the GCC compiler. Then, it is shown how the generated code can be flashed to an Arduino micro-controller. Finally, both unit and integration tests are executed. The topics are presented in chronological order.
 
 The following preparations are required for this example:
 
