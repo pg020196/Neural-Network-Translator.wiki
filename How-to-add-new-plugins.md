@@ -33,7 +33,7 @@ A new backend plugin has to inherit from the BackendPlugin class. Therefore, all
 <br>
 In addition to an identifier and a description required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be execute directly after the transformation into the intermediate format.<br>
 <br>
-For the conversion to C-code there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-backend_utils), which can be utilized in order to simplify the creation of new backend plugins for C-code.<br>
+For the conversion to C-code there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-GCC-backend_utils), which can be utilized in order to simplify the creation of new backend plugins for C-code.<br>
 <br>
 All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
 
