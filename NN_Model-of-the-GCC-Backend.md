@@ -1,6 +1,6 @@
 This page covers the idea of the nn_model in the gcc_backend. The nn_model consists of a .h-template and .c-template which represent templates for regular .h- and .c-files.
 
-The *.h-template* holds hold two different types of code:
+The *.h-template* holds two different types of code:
 
 * **Static Code**: Code for variable definitions and function signatures.
 * **Code with Marker Elements:** While translating a neural network model, these marker elements are replaced with the proper values extracted from the neural network model. 
