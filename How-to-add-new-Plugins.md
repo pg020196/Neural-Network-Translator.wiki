@@ -5,7 +5,7 @@ All plugins need a unique identifier in order to differentiate between the avail
 In the following sections, the process for the specific plugins will be described in more detail.
 
 # Frontend
-Frontend plugins transform a given input file, for example, an h5-file, containing the architecture of a neural network and the trained weights, produced by a framework into an intermediate JSON format specified within this project.<br>
+Frontend plugins transform a given input file, for example, an h5-file, containing the architecture of a neural network and the weights, produced by the training phase with a framework into an intermediate JSON format specified within this project.<br>
 <br>
 A new frontend plugin has to be inherited from the FrontendPlugin class. Therefore, all frontend plugins have to provide a method with the following signature in order to convert an input to the intermediate format:<br>
 `def transform_to_intermediate_format(self, input)`<br>
@@ -31,9 +31,8 @@ Backend plugins convert data from the intermediate format into a specific output
 A new backend plugin has to inherit from the BackendPlugin class. Therefore, all backend plugins have to provide a method with the following signature in order to convert data from the intermediate format into a specific output format:<br>
 `def translate_to_native_code(self, input)`<br>
 <br>
-In addition to an identifier and a description required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be execute directly after the transformation into the intermediate format.<br>
+In addition to an identifier and a description required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be executed directly after the transformation into the intermediate format.<br>
 <br>
-For the conversion to C-code there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-GCC-backend_utils), which can be utilized in order to simplify the creation of new backend plugins for C-code.<br>
+For the conversion to C-code, there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-GCC-backend_utils), which can be utilized in order to simplify the creation of new backend plugins for C-code.<br>
 <br>
 All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
-
