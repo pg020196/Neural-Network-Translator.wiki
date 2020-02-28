@@ -8,7 +8,7 @@ The following preparations are required for this example:
 
 ## 1. Create Sample Neural Networks
 
-In first step, a model of a neural network will be created by using the Jupyter Notebook provided in the "samples/keras"-folder of this repository. To do so, simply launch the Jupyter Notebook server. If you followed the "[Getting Started](https://github.com/pg020196/Neural-Network-Translator/wiki/Getting-Started)"-guide you can start the Jupyter Notebook by simply clicking start and typing the following:
+In a first step, a model of a neural network will be created by using the Jupyter Notebook provided in the "samples/keras"-folder of this repository. To do so, simply launch the Jupyter Notebook server. If you followed the "[Getting Started](https://github.com/pg020196/Neural-Network-Translator/wiki/Getting-Started)"-guide you can start the Jupyter Notebook by simply clicking start and typing the following:
 
 ```
 Jupyter Notebook (nnt)
@@ -16,17 +16,17 @@ Jupyter Notebook (nnt)
 
 Next, you should see the file navigation of the Jupyter server. Navigate to the location where you cloned the repository to, select "*Neural-Network-Translator*" -> "*samples*" -> "*keras*" -> "*keras example networks.ipynb*". Then, simply follow the Jupyter Notebook to create a sample neural network. In this example, we will only use the "2 Layer Diabetes" model.
 
-You can also try to translate other neural network models which were created with keras, if the model does only contain supported layers and arguments. You can find the supported layers at the [NN_Model section](https://github.com/pg020196/Neural-Network-Translator/wiki/NN_Model-of-the-GCC-Backend) of this wiki.
+You can also try to translate other neural network models that were created with Keras if the model does only contain supported layers and arguments. You can find the supported layers at the [NN_Model section](https://github.com/pg020196/Neural-Network-Translator/wiki/NN_Model-of-the-GCC-Backend) of this wiki.
 
 ## 2. Translate Neural Networks
 
-After creating a neural network model we now can translate it to. Therefore, launch the Anaconda Prompt. In the next step, activate the NNT-Environment by typing:
+After creating a neural network model we now can translate it to native code. Therefore, launch the Anaconda Prompt. In the next step, activate the NNT-Environment by typing:
 
 ```
 activate nnt
 ```
 
-Next, navigate to the project "Neural-Network-Translator"-project folder. Then, we will use the nn_translator.py-file to translate our model. [The NN Translator wiki page](https://github.com/pg020196/Neural-Network-Translator/wiki/NN-Translator) provides useful information about the nn_translator's software architecture and its parameters. To see all parameters in your Anaconda Prompt, you can type:
+Next, navigate to the project "Neural-Network-Translator"-project folder. Then, we will use the nn_translator.py-file to translate our model. [The NN Translator wiki page](https://github.com/pg020196/Neural-Network-Translator/wiki/NN-Translator) provides useful information about the Neural-Network-Translator's software architecture and its parameters. To see all parameters in your Anaconda Prompt, you can type:
 
 ```
 python nn_translator.py -h
@@ -36,7 +36,7 @@ This will create the following output:
 
 <p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/wiki/how_to_run_nnt_help.png" alt="Screenshot of the Anaconda Prompt with the help menu of the nn_translator" width="90%"/></p>
 
-In addition to all the parameters, the help function will also show you all available frontends, backends and conversions.
+In addition to all parameters, the help function will also show you all available frontend-, backend-, and conversion-plugins.
 
 To actually translate the created neural network, use the following call while being in the root folder of the Neural-Network-Translator
 
@@ -46,11 +46,11 @@ python nn_translator.py -f keras -b gcc -i samples\keras\out\2_layer_diabetes.h5
 
  The parameters are set as follows:
 
-* -f: The model is created with Keras, therefore, the frontend is set to keras
-* -b: The compiler used for the Arduino is the GCC compiler, therefore, the backend is set to gcc
+* -f: The model is created with Keras, therefore, the frontend is set to Keras
+* -b: The compiler used for the Arduino is the GCC compiler, therefore, the backend is set to GCC
 * -i: This path specifies the location of the neural network model created earlier
-* -o: This parameters specifies the name of the output file and directory
-* -e: The Neural-Network-Translator simply creates a translation of the neural network model to native code. Thus, the *predict* method must actually be called by another code snippet. For instance, in our example we want to flash the neural network model on an arduino controller and, therefore, an .ino-file is required which manages the platform specific input and output operations. Since we do not want to manually copy the generated .h- and .c-files into the project folder of our .ino-file, we can simply provide a path to such a executable file which is then copied to the output directory specified above.
+* -o: This parameter specifies the name of the output file and directory
+* -e: The Neural-Network-Translator simply creates a translation of the neural network model to native code. Thus, the *predict* method must be called by another code snippet. For instance, in our example we want to flash the neural network model on an Arduino controller and, therefore, a .ino-file is required which manages the platform-specific input and output operations. Since we do not want to manually copy the generated .h- and .c-files into the project folder of our .ino-file, we can simply provide a path to such an executable file which is then copied to the output directory specified above.
 
 The translation process should look like the following:
 
@@ -66,7 +66,7 @@ After successfully translating the model, start the Arduino IDE and open the 2ld
 
 ## 4. Executing Units and Integration-Tests
 
-After changing the code in any frontend, backend or conversion plug-in, unit tests allow to quickly check if everything still works as expected.
+After changing the code in any frontend-, backend- or conversion-plugin, the provided unit tests allow you to quickly check if everything still works as expected.
 
 To run the unit tests, make sure that you are in the root directory of the Neural-Network-Translator folder and simply run the following command:
 
@@ -86,7 +86,7 @@ python -m test.gcc_backend_utils
 
 <p align="center"><img src="https://github.com/pg020196/Neural-Network-Translator/blob/Sprint06/.github/resources/wiki/how_to_run_nnt_unit_test.png" alt="Screenshot of the Anaconda Prompt with the unit tests for the components" width="90%"/></p>
 
-Unfortunately, currently no explicit unit tests for the c-code are provided but you can check changes on the c-code by using the integration test. Please keep in mind that the provided integration test only works with the "*2 Layer Diabetes*" and "*3 Layer Diabetes*" model. To check other models you might have to adjust the integration test, especially the input data. Nevertheless, since we are focusing on the 2 Layer Diabetes model in this example, we can simply run the integration test with the following command:
+Unfortunately, at the moment no explicit unit tests for the c-code are provided but you can check changes on the c-code by using the integration test. Please keep in mind that the provided integration test only works with the "*2 Layer Diabetes*" and "*3 Layer Diabetes*" model. To check other models you might have to adjust the integration test, especially the input data. Nevertheless, since we are focusing on the 2 Layer Diabetes model in this example, we can simply run the integration test with the following command:
 
 ```
 python -m samples.arduino.arduino_integration_test
