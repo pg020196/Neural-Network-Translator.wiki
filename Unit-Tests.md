@@ -1,4 +1,4 @@
-In order to test new functionalities and refactorings of the Neural-Network-Translator some unit tests have been implemented.<br>
+In order to test new functionalities and refactorings of the Neural-Network-Translator, some unit tests have been implemented.<br>
 ### Execution of all available Unit Tests
 To execute all available unit tests for this project, the following command can be executed (from the root directory of the repository): <br>`python -m test.complete_test_suite`<br><br>
 This module will call all test cases from all available unit test suites.<br>
