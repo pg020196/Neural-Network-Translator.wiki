@@ -29,7 +29,6 @@ The unit tests for the backend_utils class include 26 tests at the moment.<br>
 * test_getNumberOfLayers_3DenseLayerInput_correctNumberOfLayers 
 * test_getLayerTypesString_2DenseLayerInput_correctLayerTypesString 
 * test_getOutputDimensions_poolingLayerInput_correctHeightWidthDepthDimensions 
-* test_getBiasInformation_3DenseLayerAllUsingBiasTrueInput_correctBiasValueStringBiasIndicesString 
 * test_getWeightInformation_MixedLayerSomeUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString
 
 This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
