@@ -11,7 +11,7 @@ The following *marker elements* are used in the *.h-template*:
 
 | Maker Name                | Description                                                  |
 | :------------------------ | ------------------------------------------------------------ |
-| ###activationFunctions### | An array which contains the activation function identifiers as int values for each layer. The length of the array is *###dimNumberLayers###*. The possible integer values are specified below in the "Activation Function"-Enumeration. |
+| ###activationFunctions### | An array which contains the activation function identifiers as integer values for each layer. The length of the array is *###dimNumberLayers###*. The possible integer values are specified below in the "Activation Function"-enumeration. |
 | ###bias###                | Holds all the bias values for all the layers as a flattened array. The length of the array is *###dimBias###*. |
 | ###dimNumberLayers###     | Defines the total number of layers including the (input, output, and hidden layers) - 1. |
 | ###horizontalStride###    | Defines the horizontal step sizes for the filter of each layer. The length of the array is *###dimNumberLayers###*. |
