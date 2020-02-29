@@ -31,8 +31,6 @@ The environments can be set up as follows:
 
   `conda create -n nnt pip python=3.7`
 
-  `conda update -n base -c defaults conda`
-
   `activate nnt`
 
 - In Anaconda Prompt, navigate to `setup\`
