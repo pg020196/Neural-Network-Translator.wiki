@@ -37,6 +37,8 @@ The environments can be set up as follows:
 
 - Install NNT-Requirements: `pip install -r nnt_requirements.txt`
 
+- Install PyTorch following the pip installation instructions on the [PyTorch website](https://pytorch.org/)
+
 #### b) Set up the Environment using the provided `nnt_environment.yml`
 
 - Open Anaconda Prompt and execute the following command: `conda env create -f nnt_environment.yml`
