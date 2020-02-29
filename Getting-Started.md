@@ -33,6 +33,8 @@ The environments can be set up as follows:
 
   `activate nnt`
 
+- Open Anaconda Navigator and install Jupyter Notebook in version **6.0.3**
+
 - In Anaconda Prompt, navigate to `setup\`
 
 - Install NNT-Requirements: `pip install -r nnt_requirements.txt`
