@@ -26,7 +26,7 @@ After creating a neural network model, we now can translate it to native code. T
 activate nnt
 ```
 
-Next, navigate to the _Neural-Network-Translator_-project folder. Then, we will use the nn_translator.py-file to translate our model. [The NN Translator wiki page](https://github.com/pg020196/Neural-Network-Translator/wiki/NN-Translator) provides useful information about the Neural-Network-Translator's software architecture and its parameters. To see all parameters in your Anaconda Prompt, you can type:
+Next, navigate to the _Neural-Network-Translator_-project folder. Then, we will use the nn_translator.py-file to translate our model. [The NN Translator wiki page](https://github.com/pg020196/Neural-Network-Translator/wiki/Neural-Network-Translator) provides useful information about the Neural-Network-Translator's software architecture and its parameters. To see all parameters in your Anaconda Prompt, you can type:
 
 ```
 python nn_translator.py -h
