@@ -45,6 +45,7 @@ The environments can be set up as follows:
 
 - Open Anaconda Prompt and execute the following command: `conda env create -f nnt_environment.yml`
 - Activate new environment: `activate nnt`
+- Install PyTorch following the pip installation instructions on the [PyTorch website](https://pytorch.org/)
 
 #### c) Set up the Environment for the CNTK Jupyter Notebook
 
