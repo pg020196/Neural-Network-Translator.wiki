@@ -1,4 +1,4 @@
-In order to test new functionalities and refactorings of the Neural-Network-Translator, some unit tests have been implemented.<br>
+To test new functionalities and refactorings of the Neural-Network-Translator, some unit tests have been implemented.<br>
 ### Execution of all available Unit Tests
 To execute all available unit tests for this project, the following command can be executed (from the root directory of the repository): <br>`python -m test.complete_test_suite`<br><br>
 This module will call all test cases from all available unit test suites.<br>
@@ -22,7 +22,7 @@ This tests can also be executed seperately with the following command (executed 
 ### Unit Tests for the backend_utils
 The unit tests for the backend_utils class include 26 tests at the moment.<br>
 <br>
-**Exemplary unit tests:**
+**Examplary unit tests:**
 * test_replaceMarkers_stringWithSingleMarker_correctReplacedMarker
 * test_replaceMarkers_stringWithNotExistentMarker_noReplacementDone
 * test_convertArrayToString_onlyIntegerValues_correctStringRepresenationOfIntegerValues
@@ -31,5 +31,5 @@ The unit tests for the backend_utils class include 26 tests at the moment.<br>
 * test_getOutputDimensions_poolingLayerInput_correctHeightWidthDepthDimensions 
 * test_getWeightInformation_MixedLayerSomeUsingWeightsTrueInput_correctWeightsValueStringWeightsIndicesString
 
-This tests can also be executed seperately with the following command (executed from the root directory of the repository): <br> 
+This tests can also be executed separately with the following command (executed from the root directory of the repository): <br> 
 `python -m test.backend_utils_test` <br>
