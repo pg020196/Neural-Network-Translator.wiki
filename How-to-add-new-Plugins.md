@@ -1,6 +1,6 @@
 To create a new plugin for the Neural-Network-Translator, a new python class has to be added in one of the folders (frontend, backend or conversation).<br>
 <br>
-All plugins need a unique identifier to differentiate between the available plugins and a brief description for the use case of the plugin.<br>
+All plugins need a unique identifier to differentiate between the available plugins and a brief description of the use case of the plugin.<br>
 <br>
 In the following sections, the process for creating specific plugins will be described in more detail.
 
@@ -33,6 +33,6 @@ A new backend plugin has to inherit from the BackendPlugin class. Therefore, all
 <br>
 In addition to an identifier and a description, required conversions can be specified in the field _prerequisites_. The corresponding conversion plugins will be executed directly after the transformation into the intermediate format.<br>
 <br>
-For the conversion to C code, there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-GCC-backend_utils). This library can be utilized in order to simplify the creation of new backend plugins for C code.<br>
+For the conversion to C code, there already exists a library with commonly needed methods as described [here](https://github.com/pg020196/Neural-Network-Translator/wiki/Usage-of-the-GCC-backend_utils). This library can be utilized to simplify the creation of new backend plugins for C code.<br>
 <br>
-All backend plugins have to be placed in the folder _/backend_ in order to be detected as available backend plugin.
+All backend plugins have to be placed in the folder _/backend_ to be detected as available backend plugin.
